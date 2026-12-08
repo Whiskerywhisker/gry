@@ -21,7 +21,9 @@ let pytania = [
   },
 ];
 
-let numerPytania = Math.floor(Math.random() * pytania.length);
+let uzytePytania = [];
+
+let numerPytania = 0;
 let liczbaPunktow = 0;
 
 let trescPytania = document.getElementById("tresc-pytania");
@@ -52,10 +54,10 @@ function sprawdzOdpowiedz() {
 
   iloscPunktow.innerText = "Punkty: " + liczbaPunktow;
 
-  numerPytania++;
+  numerPytania = wylosujNumerPytania();
   input.value = "";
 
-  if (numerPytania < pytania.length) {
+  if (numerPytania !== undefined) {
     wyswietlPytanie();
   } else {
     trescPytania.innerText = "Koniec quizu!";
@@ -66,8 +68,26 @@ function sprawdzOdpowiedz() {
   }
 }
 
+function wylosujNumerPytania() {
+  let los = undefined;
+
+  if (uzytePytania.length < pytania.length) {
+    do {
+      los = Math.floor(Math.random() * pytania.length);
+      console.log("próba wylosowania: " + los);
+    } while (uzytePytania.includes(los));
+  }
+
+  uzytePytania.push(los);
+
+  console.log("wylosowano pytanie: " + los);
+  return los;
+}
+
 function nowaGra() {
-  numerPytania = Math.floor(Math.random() * pytania.length);
+  uzytePytania = [];
+
+  numerPytania = wylosujNumerPytania();
   liczbaPunktow = 0;
 
   przycisk.disabled = false;
@@ -81,4 +101,4 @@ function nowaGra() {
 }
 
 // Start programu
-wyswietlPytanie();
+nowaGra();
