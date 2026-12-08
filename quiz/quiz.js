@@ -21,7 +21,7 @@ let pytania = [
   },
 ];
 
-let numerPytania = 0;
+let numerPytania = Math.floor(Math.random() * pytania.length);
 let liczbaPunktow = 0;
 
 let trescPytania = document.getElementById("tresc-pytania");
@@ -67,7 +67,7 @@ function sprawdzOdpowiedz() {
 }
 
 function nowaGra() {
-  numerPytania = 0;
+  numerPytania = Math.floor(Math.random() * pytania.length);
   liczbaPunktow = 0;
 
   przycisk.disabled = false;
