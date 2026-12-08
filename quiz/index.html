@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+
+  <body>
+    <h2>Quiz wiedzy</h2>
+
+    <p id="numer-pytania">Pytanie 1</p>
+    <p id="tresc-pytania">Pytanie</p>
+    <p id="punkty">Punkty: 0</p>
+
+    <input type="text" id="pole-z-odpowiedzia" />
+
+    <p id="komunikat">---</p>
+    <p id="wynik-koncowy"></p>
+
+    <button id="przycisk" onclick="sprawdzOdpowiedz()">Sprawdź</button>
+
+    <button onclick="nowaGra()">Nowa gra</button>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>
