@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Obrona zamku</title>
+    <title>Obrona mojego zamku</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <main id="app">
-      <h1>🏰 Obrona zamku</h1>
+      <h1>🏯 Obrona mojego zamku</h1>
       <p>Runda: {{ runda }} z 5</p>
       <p>{{ komunikat }}</p>
 
@@ -24,7 +24,7 @@
        -->
       <!-- Ręczny sposób na przyciski -->
       <button key="Ogień 🔥" :disabled="koniec" @click="zagraj('Ogień 🔥')">
-        Ogień 🔥
+        Atak ogniem 🔥
       </button>
       <button key="Woda 💧" :disabled="koniec" @click="zagraj('Woda 💧')">
         Woda 💧
