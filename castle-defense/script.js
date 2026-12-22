@@ -9,7 +9,7 @@ Vue.createApp({
         liść: "woda",
       },
       runda: 1,
-      komunikat: "Wybierz atak!",
+      komunikat: "Potwór się zbliża!",
       koniec: false,
     };
   },
@@ -41,7 +41,7 @@ Vue.createApp({
 
     restart() {
       this.runda = 1;
-      this.komunikat = "Wybierz atak!";
+      this.komunikat = "Potwór się zbliża!";
       this.koniec = false;
     },
   },
