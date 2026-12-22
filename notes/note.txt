@@ -1,0 +1,27 @@
+# Aplikacje webowe
+Programowanie zaawansowanych aplikacji webowych
+Pracownia zaawansowanych aplikacji webowych
+- HTML
+- CSS
+- JavaScript
+- Vue.js
+
+
+# Aplikacje mobilne
+Programowanie aplikacji mobilnych
+Pracownia aplikacji mobilnych
+- JavaScript
+- React Native
+
+
+Pracownia programowania obiektowego
+- C#  
+- (Java?)
+
+Pracownia narzędzi programistycznych
+- git
+
+Pracownia projektowania oprogramowania
+
+
+
