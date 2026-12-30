@@ -63,6 +63,14 @@ class Program
         {
             Zadanie6();
         }
+        else if (opcja == "8")
+        {
+            Zadanie8();
+        }
+        else if (opcja == "9")
+        {
+            Zadanie9();
+        }
         else
         {
             Console.WriteLine("Opcja nieznana");
@@ -138,6 +146,52 @@ class Program
         else
         {
             Console.WriteLine($"{gracz2.imie} nie może grać.");
+        }
+    }
+
+
+
+
+    static void Zadanie8()
+    {
+        Console.WriteLine("Podaj liczbę całkowitą:");
+        int liczba = Convert.ToInt32(Console.ReadLine());
+
+        if (liczba % 2 == 0)
+        {
+            Console.WriteLine("Liczba jest parzysta");
+        }
+        else
+        {
+            Console.WriteLine("Liczba jest nieparzysta");
+        }
+    }
+
+
+    static void Zadanie9()
+    {
+        Console.WriteLine("Podaj liczbę punktów:");
+        int punkty = Convert.ToInt32(Console.ReadLine());
+
+        if (punkty < 0 || punkty > 100)
+        {
+            Console.WriteLine("Nieprawidłowa liczba punktów");
+        }
+        else if (punkty >= 90)
+        {
+            Console.WriteLine("Ocena: bardzo dobra");
+        }
+        else if (punkty >= 75)
+        {
+            Console.WriteLine("Ocena: dobra");
+        }
+        else if (punkty >= 50)
+        {
+            Console.WriteLine("Ocena: dostateczna");
+        }
+        else
+        {
+            Console.WriteLine("Ocena: niedostateczna");
         }
     }
 }
