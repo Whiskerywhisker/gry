@@ -1,27 +1,34 @@
-# Aplikacje webowe
+# Aplikacje webowe - najlepszy
 Programowanie zaawansowanych aplikacji webowych
 Pracownia zaawansowanych aplikacji webowych
 - HTML
 - CSS
 - JavaScript
 - Vue.js
+- aplikacja Terrarium
 
 
-# Aplikacje mobilne
+# Aplikacje mobilne - najgorszy 1
 Programowanie aplikacji mobilnych
 Pracownia aplikacji mobilnych
 - JavaScript
 - React Native
 
 
-Pracownia programowania obiektowego
+Pracownia programowania obiektowego - najgorszy 2
 - C#  
-- (Java?)
+- TypeScript
+- Vite
+- dużo bibliotek, np. 
+- aplikacja ConsoleApp2 (obiekty, dziedziczenie)
+- aplikacja LibraryApp
+
 
 Pracownia narzędzi programistycznych
+- terminal/konsola
+- PowerShell
 - git
+- git clean, git commit, ...
 
 Pracownia projektowania oprogramowania
-
-
-
+- ?
