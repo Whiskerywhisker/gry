@@ -1,24 +1,48 @@
-﻿class Program
+﻿// Co to funkcja?
+// Funkcja to blok kodu, który wykonuje określone zadanie i może zwracać wartość.
+
+// Co to metoda?
+// Metoda to funkcja, która jest zdefiniowana w klasie.
+
+using NaukaCSharp;
+
+class Program
 {
     static void Main()
     {
-        Console.WriteLine("Wpisz liczbę, a program wyświetli liczbę większą o 100: ");
+        string wybor = Początek();
 
-        string input = Console.ReadLine();
+        if (wybor == "sto")
+        {
+            KlasaSto.Uruchom();
+        }
+        else
+        {
+            KlasaNieznana.Uruchom();
+        }
 
-        int input_jako_liczba = int.Parse(input);
-
-        int sto = 100;
-        int wynik = input_jako_liczba + sto;
-
-        Console.WriteLine($"Wynik: {wynik}");
-        Console.WriteLine("Koniec programu.");
-        Console.ReadLine();
+        Koniec();
     }
 
+    static string Początek()
+    {
+        Console.WriteLine("Napisz komendę:");
+        string wybor = Console.ReadLine();
 
+        if (wybor == "100")
+        {
+            wybor = "sto";
+        }
+
+        return wybor;
+    }
+
+    static void Koniec()
+    {
+        Console.WriteLine("Wciśnij enter, aby zakończyć program.");
+        Console.ReadLine();
+    }
 }
-
 
 
 
